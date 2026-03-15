@@ -1,0 +1,194 @@
+body{
+font-family:Poppins, sans-serif;
+margin:0;
+background:#F5F5F5;
+color:#222;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+background:#111;
+position:sticky;
+top:0;
+box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+color:white;
+font-size:22px;
+font-weight:600;
+}
+
+.logo img{
+height:40px;
+}
+
+/* NAV LINKS */
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#f1f1f1;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:150px 20px;
+background:linear-gradient(135deg,#111,#e6e6e6);
+color:white;
+}
+
+.hero h1{
+font-size:44px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:650px;
+margin:auto;
+opacity:0.9;
+}
+
+/* BUTTON */
+
+.btn{
+margin-top:25px;
+padding:12px 30px;
+background:white;
+border:none;
+color:#111;
+cursor:pointer;
+border-radius:6px;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#f2f2f2;
+color:white;
+}
+
+/* ABOUT */
+
+.about{
+padding:90px 50px;
+text-align:center;
+background:#d9d8d8;
+}
+
+/* SERVICES */
+
+.services{
+padding:90px 50px;
+text-align:center;
+background:#F0F0F0;
+}
+
+/* CARDS */
+
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.08);
+background:white;
+transition:0.3s;
+border-top:4px solid #FF6B00;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* COMMUNITY */
+
+.community{
+padding:90px 50px;
+text-align:center;
+background:#FFFFFF;
+}
+
+/* CONTACT */
+
+.contact{
+padding:90px 50px;
+text-align:center;
+background:#F0F0F0;
+}
+
+.contact form{
+max-width:420px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,
+textarea{
+padding:12px;
+border:1px solid #ddd;
+border-radius:6px;
+font-family:Poppins;
+}
+
+input:focus,
+textarea:focus{
+outline:none;
+border-color:#fafafa;
+}
+
+/* FORM BUTTON */
+
+button{
+background:#FF6B00;
+color:white;
+border:none;
+padding:12px;
+cursor:pointer;
+border-radius:6px;
+font-weight:500;
+transition:0.3s;
+}
+
+button:hover{
+background:#111;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+background:#111;
+color:white;
+font-size:14px;
+}  
